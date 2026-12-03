@@ -1,0 +1,28 @@
+body {
+    align-items: center;
+    background-color: rgb(229, 219, 241);
+}
+
+#title {
+    font-size: 40px;
+    font-weight: bold;
+    color: rgb(49, 59, 135);
+    padding-bottom: 20px;
+}
+
+#show {
+    border-radius: 25px;
+    background-color: rgb(49, 59, 135);
+    color: white;
+    font-size: 20px;
+    padding: 10px 25px;
+}
+
+.infoDiv {
+    border: 2px solid ;
+    border-color: rgb(49, 59, 135);
+    border-radius: 15px;
+    padding-bottom: 10px;
+    font-size: 20px;
+    margin: 20px 200px;
+}
